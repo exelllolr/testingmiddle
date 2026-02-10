@@ -1,0 +1,28 @@
+# Selectel Mobile Farm configuration
+# This replaces browserstack.yml for Selectel device farm
+# Based on mobile-farm-appium-example structure
+
+# Appium connection (can be overridden via env vars)
+appium_host: ${SELECTEL_APPIUM_HOST:-127.0.0.1}
+appium_port: ${SELECTEL_APPIUM_PORT:-4723}
+# Or use full URL:
+# appium_url: ${SELECTEL_APPIUM_URL}
+
+# Device UDID (required - get from 'adb devices' or Selectel panel)
+udid: ${SELECTEL_DEVICE_UDID}
+
+# Device info (optional, for logging)
+device_name: ${SELECTEL_DEVICE_NAME:-Android Device}
+platform_version: ${SELECTEL_PLATFORM_VERSION:-13.0}
+
+# App path (optional - for installing APK)
+# Use absolute path or set via APP_PATH env var
+app_path: ${APP_PATH}
+
+# Common capabilities
+capabilities:
+  newCommandTimeout: 300
+  autoGrantPermissions: true
+  # Allow installation of apps
+  noReset: false
+  fullReset: false

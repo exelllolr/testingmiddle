@@ -1,0 +1,7 @@
+browserstack-sdk
+Appium-Python-Client
+requests
+pytest
+pyyaml
+python-dotenv
+selenium
